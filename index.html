@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elite Group of Companies Australia Pty Ltd — your one-stop automotive sales and service centre in Reservoir, Victoria.">
+  <title>Elite Group of Companies Australia | Automotive Excellence</title>
+  <style>
+    :root {
+      --black: #101010;
+      --gold: #c9a45c;
+      --white: #ffffff;
+      --muted: #bdbdbd;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #080808;
+      border-bottom: 1px solid #292929;
+      padding: 18px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 1px;
+    }
+
+    nav { display: flex; flex-wrap: wrap; gap: 20px; }
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-size: .9rem;
+    }
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      min-height: 570px;
+      padding: 100px 7%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.94), rgba(0,0,0,.48)),
+        #252525;
+    }
+
+    .hero-content { max-width: 720px; }
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: .8rem;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      line-height: 1.08;
+      margin: 18px 0;
+    }
+    h1 span, h2 span { color: var(--gold); }
+    .hero p {
+      color: #dedede;
+      font-size: 1.1rem;
+      max-width: 590px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 13px 24px;
+      background: var(--gold);
+      color: #111;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 3px;
+    }
+    .button:hover { background: #e0bd79; }
+
+    section { padding: 75px 7%; }
+    .section-heading { max-width: 720px; margin-bottom: 35px; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; }
+    .section-heading p, .about p { color: var(--muted); }
+
+    .about { background: #181818; }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .service {
+      background: #1b1b1b;
+      border: 1px solid #333;
+      padding: 25px;
+      border-radius: 5px;
+    }
+    .service h3 { color: var(--gold); margin-top: 0; }
+    .service p { color: var(--muted); margin-bottom: 0; }
+
+    .future {
+      background: #181818;
+      text-align: center;
+    }
+    .future p { color: var(--muted); max-width: 700px; margin: auto; }
+
+    .contact { background: #101010; }
+    .contact-details {
+      border-left: 3px solid var(--gold);
+      padding-left: 22px;
+      color: var(--muted);
+    }
+    .contact-details strong { color: var(--white); }
+
+    footer {
+      background: #080808;
+      border-top: 1px solid #292929;
+      padding: 25px 7%;
+      color: #999;
+      text-align: center;
+      font-size: .85rem;
+    }
+
+    @media (max-width: 650px) {
+      header { padding: 18px 5%; }
+      nav { gap: 12px; }
+      .hero { padding: 75px 6%; min-height: 480px; }
+      section { padding: 55px 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">ELITE GROUP</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Elite Group of Companies Australia Pty Ltd</div>
+        <h1>Your Journey.<br><span>Our Commitment.</span></h1>
+        <p>
+          Welcome to Elite Group — your one-stop destination for automotive
+          sales and services in Reservoir, Victoria.
+        </p>
+        <a class="button" href="#services">Explore Our Services</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-heading">
+        <div class="eyebrow">Who We Are</div>
+        <h2>Welcome to <span>Elite Group</span></h2>
+        <p>
+          We bring a range of automotive solutions together in one place.
+          From pre-owned vehicle sales to vehicle care and support, our goal
+          is to make your automotive journey simpler.
+        </p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-heading">
+        <div class="eyebrow">What We Offer</div>
+        <h2>Our <span>Services</span></h2>
+        <p>Explore our current range of automotive services.</p>
+      </div>
+
+      <div class="services">
+        <article class="service">
+          <h3>Pre-Owned Car Sales</h3>
+          <p>Explore our range of pre-owned vehicles.</p>
+        </article>
+        <article class="service">
+          <h3>Mechanical Repairs</h3>
+          <p>Scheduled servicing, routine maintenance and mechanical diagnostics.</p>
+        </article>
+        <article class="service">
+          <h3>Car Batteries</h3>
+          <p>Automotive battery services and replacements.</p>
+        </article>
+        <article class="service">
+          <h3>Tyres</h3>
+          <p>Tyre inspections, replacements and fitting.</p>
+        </article>
+        <article class="service">
+          <h3>Smash Repairs</h3>
+          <p>Vehicle body repairs for collision-related damage.</p>
+        </article>
+        <article class="service">
+          <h3>Car Rentals</h3>
+          <p>Short-term and flexible vehicle hire options.</p>
+        </article>
+        <article class="service">
+          <h3>Car Wash & Detailing</h3>
+          <p>Exterior cleaning and interior vehicle detailing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="future">
+      <div class="eyebrow">Looking Ahead</div>
+      <h2>More Ways to Experience <span>Elite</span></h2>
+      <p>
+        We look forward to expanding our services and bringing more automotive
+        and travel solutions to our customers.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-heading">
+        <div class="eyebrow">Get in Touch</div>
+        <h2>Visit <span>Elite Group</span></h2>
+        <p>We welcome you to visit our location.</p>
+      </div>
+      <div class="contact-details">
+        <p><strong>Address</strong><br>
+          313 Edwardes Street, Reservoir VIC 3073, Australia
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Elite Group of Companies Australia Pty Ltd. All rights reserved.
+  </footer>
+</body>
+</html>
